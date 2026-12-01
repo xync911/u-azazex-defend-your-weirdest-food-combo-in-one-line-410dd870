@@ -1,0 +1,1 @@
+Weird food combo defense for make.fun bounty u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870: "Pickles in a milkshake: the brine cuts the sweet, the cold kills the weird, and every sip tastes like a dare I already won. Judge the combo after the first gulp, not before."
